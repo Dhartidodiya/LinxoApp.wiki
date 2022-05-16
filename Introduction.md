@@ -1,6 +1,6 @@
 Welcome to the Linxo Coding Exercise wiki! 
 
-The purpose of this wiki is to give brief details about Linxo Coding Exercise.
+The purpose of this wiki is to give details about Linxo Coding Exercise.
 
 The exercise is explained in the attached PDF file.
 
