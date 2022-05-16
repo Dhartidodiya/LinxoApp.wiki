@@ -1,1 +1,1 @@
-Welcome to the LinxoApp wiki!
+Welcome to the Linxo Coding Exercise wiki!
