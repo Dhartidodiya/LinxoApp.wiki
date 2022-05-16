@@ -1,1 +1,1 @@
-Time
+I have taken 10-12 hours time to complete this activity with the goal of "developing an app that retrieves and displays a list of photo albums. When clicking on that album, the app displays a grid of photos it contains."
